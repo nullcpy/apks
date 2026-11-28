@@ -287,7 +287,7 @@
   "com.instagram.android-455.0.0.51.72": 1794342260,
   "com.instagram.android-456.0.0.53.78": 1795449031,
   "com.instagram.android-456.1.0.56.78": 1795182775,
-  "com.instagram.android-457.0.0.55.73": 1795731522,
+  "com.instagram.android-457.0.0.55.73": 1795899119,
   "com.instagram.barcelona-434.0.0.41.74": 1794264857,
   "com.instagram.barcelona-449.0.0.54.82": 1791253079,
   "com.instagram.barcelona-450.0.0.51.78": 1791697304,
@@ -301,7 +301,8 @@
   "com.kick.mobile-40.33.0": 1793544135,
   "com.kick.mobile-40.34.0": 1794787210,
   "com.kick.mobile-40.35.4": 1795208054,
-  "com.laurencedawson.reddit_sync-23.06.30-13:39": 1795182775,
+  "com.kick.mobile-40.35.7": 1795899119,
+  "com.laurencedawson.reddit_sync-23.06.30-13:39": 1795899119,
   "com.lemon.lvoverseas-19.2.0": 1788857029,
   "com.lemon.lvoverseas-20.0.0": 1795874609,
   "com.lemon.lvoverseas-9.0.0": 1792340132,
@@ -391,6 +392,7 @@
   "com.rumble.battles-3.14.5": 1788877906,
   "com.rumble.battles-3.21.0": 1794787210,
   "com.rumble.battles-3.22.0": 1795208054,
+  "com.rumble.battles-3.24.0": 1795899119,
   "com.server.auditor.ssh.client-7.11.2": 1793213078,
   "com.server.auditor.ssh.client-7.9.0": 1791274292,
   "com.sofascore.results-26.09.28": 1792240450,
@@ -587,5 +589,6 @@
   "tv.twitch.android.app-31.8.0": 1794787210,
   "tv.twitch.android.app-31.9.0": 1793823770,
   "tv.twitch.android.app-32.1.0": 1795208054,
+  "tv.twitch.android.app-32.2.0": 1795899119,
   "videoeditor.videorecorder.screenrecorder-2.5.1.1": 1791144364
 }
